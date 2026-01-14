@@ -30,8 +30,8 @@ This script bridges that gap by creating a **recoverable, vendor-agnostic system
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/carycoursno/SystemBackup.git](https://github.com/carycourson`/SystemBackup.git)
-    cd SystemBackup
+    git clone https://github.com/carycourson/SystemBackup
+
     ```
 
 2.  Make the script executable:
