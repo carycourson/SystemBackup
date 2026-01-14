@@ -3,7 +3,7 @@
 A robust, configurable Bash script designed to automate full system backups for Linux servers. Unlike standard "home-only" backup tools, this script creates a portable archive of the entire root filesystem, ensuring that system-wide configurations, service definitions, and application dependencies are preserved.
 
 ## The "Why"
-I built this for my home server—a machine that hosts game servers (FoundryVTT), web proxies (Nginx), and various containerized apps. Over the years, this server has accumulated "configuration drift": unique tweaks to system files, firewall rules, and service optimizations that I likely wouldn't remember how to recreate from scratch.
+I built this for my home server—a machine that hosts game servers (FoundryVTT), web proxies, streaming video and music, and various containerized apps. Over the years, this server has accumulated "configuration drift": unique tweaks to system files, firewall rules, and service optimizations that I likely wouldn't remember how to recreate from scratch.
 
 Standard advice often suggests "just backing up `/home`." However, for a "Pet" server (one that is hand-reared and customized), losing `/etc`, `/opt`, or `/var` means losing the actual functionality of the server.
 
