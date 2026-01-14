@@ -2,7 +2,7 @@
 
 # ==============================================================================
 # SCRIPT: server_backup.sh
-# AUTHOR: [Your Name]
+# AUTHOR: [Scott Courson]
 # DESCRIPTION:  Robust system backup utility featuring:
 #               - Multi-core compression (pigz) with fallback
 #               - Incremental vs Full toggle (tar snapshots)
@@ -21,7 +21,7 @@ CHECKPOINT_VAL=75000                     # Update frequency for UI
 COMP_LEVEL="-1"                          # Default compression speed
 FREE_CORES=1                             # Leave 1 core free for system tasks
 USE_OFFSITE="false"
-REMOTE_NAME="onedrive"
+REMOTE_NAME="onedrive"                   # If I ever get fiber, this will be useful
 REMOTE_PATH="backups/linux_server/"
 UPLOAD_SPEED="0"                         # 0 = Unlimited
 
