@@ -36,6 +36,7 @@ This script bridges that gap by creating a **recoverable, vendor-agnostic system
 
 2.  Make the script executable:
     ```bash
+    cd SystemBackup
     chmod +x server_backup.sh
     ```
 
